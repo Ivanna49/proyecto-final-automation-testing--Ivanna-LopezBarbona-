@@ -63,7 +63,7 @@ Usuario inválido
 Instalación
 Clonar el repositorio:
 
-git clone https://github.com/TU-USUARIO/automation-testing-final.git
+git clone https://github.com/Ivanna49/proyecto-final-automation-testing--Ivanna-LopezBarbona-
 Ingresar al directorio:
 
 cd automation-testing-final
